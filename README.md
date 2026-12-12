@@ -88,3 +88,7 @@ As the project grows, additional features may include:
 Designed and developed by **Seth Taylor**.
 
 This project is part of my continued journey in software engineering and web development, with a focus on gaining experience building real-world applications for businesses.
+
+
+## github pages link
+https://devsetht.github.io/E.R.-Automotive-Clinic/#/gallery
