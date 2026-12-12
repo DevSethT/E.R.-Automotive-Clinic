@@ -1,77 +1,23 @@
-.header{
-    display: flex;
-    justify-content: space-between;
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 12px 6%;
+  background: #171313;
+  font-family: Arial, Helvetica, sans-serif;
 }
-
-.header__logo-container{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.header__logo{
-    width: 100px;
-}
-
-.header__name{
-
-}
-
-.header__navbar{
-display: flex;
-justify-content: center;
-align-items: center;
-}
-
-.navbar__links{
-    display: flex;
-    list-style: none;
-    padding: 0;
-    gap: 10px;
-    margin: 0;
-}
-
-.navbar__link{
-    margin: 0 10px;
-    color: white
-}
-
-.navbar__link:hover{
-    text-decoration: none;
-    color: rgb(255, 23, 23);
-}
-
-.navbar__link:active{
-    text-decoration: none;
-}
-
-.navbar__text{
-    text-decoration: none;
-    color: white;
-}
-
-.navbar__text:active{
-    text-decoration: none;
-    color: rgb(255, 23, 23);
-}
-
-.navbar__HL{
-    text-decoration: none;
-}
-
-.header__call-container{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-right: 10px;
-}
-
-.header__call-btn{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.header__call-logo{
-    height: 20px;
+.header__logo-container { display: flex; flex-shrink: 0; }
+.header__logo { width: 90px; height: auto; }
+.navbar__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; margin: 0; padding: 0; list-style: none; }
+.navbar__HL { color: #fff; font-size: .95rem; font-weight: 700; text-decoration: none; }
+.navbar__HL:hover, .navbar__HL:focus-visible { color: #ff8585; }
+.header__call-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 16px; border: 1px solid #f04444; border-radius: 5px; color: #fff; font-size: .9rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.header__call-btn:hover { background: #b8141a; }
+.header__call-logo { width: 16px; height: 16px; filter: brightness(0) invert(1); }
+@media (max-width: 600px) {
+  .header { flex-wrap: wrap; gap: 16px; }
+  .header__logo { width: 75px; }
+  .header__navbar { order: 3; width: 100%; }
+  .navbar__links { gap: 20px; }
 }

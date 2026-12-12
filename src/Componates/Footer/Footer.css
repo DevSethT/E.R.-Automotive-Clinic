@@ -1,84 +1,17 @@
-.footer{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin: 20px 10px 0 10px;
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 45px 6% 25px;
+  background: #171313;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
 }
-
-.footer__copyright{
-
-}
-
-.footer__location{
-
-}
-
-.footer__location-link{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 5px;
-}
-
-.footer__email{
-
-}
-
-.footer__email-link{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 5px;
-}
-
-
-.footer__phone{
-
-}
-
-.footer__phone-link{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 5px;
-}
-
-.footer__links-container{
-
-}
-
-.footer__links{
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-
-}
-
-.footer__link{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 5px;
-}
-
-.footer__link-text{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.footer__phone-img{
-    height: 20px;
-}
-
-.footer__location-img{
-    height: 20px;
-}
-
-.footer__email-img{
-    height: 20px;
-}
-
-.footer__link-logo{
-    height: 20px;
-}
+.footer__brand strong { font-size: 1.15rem; }
+.footer__brand p { color: #c8bebe; }
+.footer__contact { display: grid; gap: 12px; }
+.footer__contact a { display: flex; align-items: center; gap: 10px; color: #eee6e6; text-decoration: none; overflow-wrap: anywhere; }
+.footer__contact a:hover { text-decoration: underline; }
+.footer__contact img { flex: 0 0 18px; width: 18px; height: 18px; filter: brightness(0) invert(1); }
+.footer__copyright { width: 100%; margin: 8px 0 0; padding-top: 20px; border-top: 1px solid #494040; color: #b9adad; font-size: .85rem; }

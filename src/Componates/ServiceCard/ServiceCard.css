@@ -1,13 +1,36 @@
-.service-card{
-    background-color: #f5f5f5;
-    border-radius: 10px;
-    padding: 10px;
-    text-align: center;
-    width: 15%;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    gap: 10px;
-    margin: 10px;
-    height: 300px;
-    border: 2px solid red;
+.service-card {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e8e3e3;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgb(28 15 15 / 6%);
+}
+
+.service-card__icon-wrap {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  background: #fce8e8;
+  border-radius: 10px;
+}
+
+.service-card__icon {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.service-card__title {
+  margin: 22px 0 10px;
+  color: #1b1717;
+  font-size: 1.15rem;
+}
+
+.service-card__description {
+  margin: 0;
+  color: #625c5c;
+  line-height: 1.6;
 }

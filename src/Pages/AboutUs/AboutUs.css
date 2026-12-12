@@ -1,0 +1,9 @@
+.aboutus { background: #f7f5f4; color: #201b1b; font-family: Arial, Helvetica, sans-serif; }
+.aboutus__hero { padding: 80px max(6%, calc((100% - 1200px) / 2)); background: #241c1c; color: #fff; text-align: center; }
+.aboutus__eyebrow { margin: 0 0 16px; color: #b3141b; font-size: .78rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+.aboutus__hero .aboutus__eyebrow { color: #ff8585; }
+.aboutus__hero h1, .aboutus__meet h2 { margin: 0; font-size: clamp(2.5rem, 5vw, 4rem); letter-spacing: -.04em; }
+.aboutus__hero > p:last-child { max-width: 600px; margin: 20px auto 0; color: #e0d7d7; font-size: 1.1rem; line-height: 1.7; }
+.aboutus__meet { max-width: 1200px; min-height: 300px; margin: 0 auto; padding: 75px 6%; text-align: center; }
+.aboutus__meet h2 { font-size: clamp(2rem, 4vw, 3rem); }
+.aboutus__meet-container { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; max-width: 720px; margin: 32px auto 0; text-align: left; }
