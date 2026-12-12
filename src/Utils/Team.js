@@ -2,9 +2,9 @@
 const team = [
   {
     id: 1,
-    name: 'Aric',
+    name: 'Eric',
     role: 'Owner/Mechanic',
-    bio: 'Aric is the owner and lead mechanic at E.R. Automotive Clinic. With over 15 years of experience, he ensures all vehicles receive the highest quality service.',
+    bio: 'Eric is the owner and lead mechanic at E.R. Automotive Clinic. With over 15 years of experience, he ensures all vehicles receive the highest quality service.',
     photo: null,
   },
     {
@@ -16,7 +16,7 @@ const team = [
   },
     {
     id: 3,
-    name: 'Danny',
+    name: 'Dani',
     role: 'Receptionist',
     bio: 'Danny is our friendly receptionist who greets you upon arrival and keeps everything running smoothly at E.R. Automotive Clinic.',
     photo: null,
