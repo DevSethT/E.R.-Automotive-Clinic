@@ -18,7 +18,7 @@ const team = [
     id: 3,
     name: 'Dani',
     role: 'Receptionist',
-    bio: 'Danny is our friendly receptionist who greets you upon arrival and keeps everything running smoothly at E.R. Automotive Clinic.',
+    bio: 'Dani is our friendly receptionist who greets you upon arrival and keeps everything running smoothly at E.R. Automotive Clinic.',
     photo: null,
   },
 ];
